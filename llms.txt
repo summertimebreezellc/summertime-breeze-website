@@ -1,0 +1,43 @@
+# Summertime Breeze LLC
+
+> Summertime Breeze LLC provides heating, air conditioning, ventilation, and refrigeration services for residential and commercial properties. Services include diagnostic services, a Maintenance Member plan, AC and heating tune-ups, and dryer vent cleaning. All work is backed by our guarantee: fixed right the first time, or the return visit is on us: if you are not completely satisfied with our services, we will make it right.
+
+Who it is for: homeowners and business owners who need heating, cooling, ventilation, or refrigeration service.
+
+How to start: service is by appointment. Call 678-362-2863 or email Summertimebreezellc@gmail.com to schedule.
+
+## Service area
+
+Based in Atlanta, GA. Serving Atlanta, GA and surrounding areas, up to about an hour's drive outside Atlanta for the right job. All service is by appointment only.
+
+## Published prices
+
+- Diagnostic services fee: $125.00 (Maintenance Members: $70.00)
+- Maintenance Member plan: $450.00 per year for one AC unit system, 2 visits included; each additional AC unit $100.00; members also receive a 10% discount
+- AC tune-up: $160.00
+- Heating tune-up: $160.00
+- Dryer vent cleaning: $175-$250 standard vent depending on length and backup; $300 roof vent
+
+## Pages
+
+- [Home](https://summertimebreeze.com/home.md): Expert HVAC services for your home or business, our guarantee, services overview, and published prices
+- [Services](https://summertimebreeze.com/services.md): Diagnostic services, the Maintenance Member plan and what its 2 yearly visits include, AC tune-up, heating tune-up, and dryer vent cleaning
+- [Pricing](https://summertimebreeze.com/pricing.md): The full published price list, one box per service
+- [About](https://summertimebreeze.com/about.md): Who Summertime Breeze LLC is, our guarantee, and how we work (by appointment)
+- [FAQ](https://summertimebreeze.com/faq.md): Answers about services, prices, the Maintenance Member plan, and scheduling
+- [Contact](https://summertimebreeze.com/contact.md): Call 678-362-2863 or email Summertimebreezellc@gmail.com; service by appointment; serving Atlanta, GA and surrounding areas
+
+## Legal
+
+- [Terms of Service](https://summertimebreeze.com/terms.md): Appointments, diagnostic fee, pricing, payment, and the satisfaction guarantee
+- [Privacy Policy](https://summertimebreeze.com/privacy.md): What information we collect and how we use it
+
+## Optional
+
+- [Full text of every page](https://summertimebreeze.com/llms-full.txt): the complete markdown mirror of the site in one file
+
+
+Coil cleaning: outdoor condenser $125-$300 depending on buildup; indoor evaporator $250; indoor severe heavy buildup with coil pulled $400-$700.
+Drain cleaning: $75-$200 depending on the clog.
+Dryer vent cleaning: $175-$250 standard vent depending on length and backup; $300 roof vent.
+Service area: South Metro Atlanta to Midtown Atlanta, including McDonough, Griffin, and Peachtree City.
