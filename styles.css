@@ -437,3 +437,21 @@ section.alt,
   .brand img { height: 130px; }
   .hero .logo-hero { width: 99vw; }
 }
+
+/* Arthur: 70-80% bigger than fb4 (header 152, hero 1080).
+   Header 266px (+75%), mobile 182px (+75%), hero 1890px (+75%).
+   Hero image centered, whitespace may overflow, letters not cropped. */
+.brand img { height: 266px; width: auto; max-width: none; }
+.hero { overflow: hidden; }
+.hero .logo-hero {
+  width: min(1890px, 175vw);
+  max-width: none;
+  height: auto;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+@media (max-width: 640px) {
+  .brand img { height: 182px; }
+  .hero .logo-hero { width: 143vw; }
+}
