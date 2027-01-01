@@ -455,3 +455,11 @@ section.alt,
   .brand img { height: 182px; }
   .hero .logo-hero { width: 143vw; }
 }
+
+/* S check: full S in SUMMERTIME visible at every width.
+   Cap hero image so letters (~69% of image width) stay inside
+   the screen on tablet/mobile too; big size kept. */
+.hero .logo-hero { width: min(1890px, 140vw); }
+@media (max-width: 640px) {
+  .hero .logo-hero { width: 138vw; }
+}
