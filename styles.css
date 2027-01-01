@@ -251,3 +251,60 @@ h2.block-title { color: var(--deep); font-size: 1.55rem; margin: 0 0 12px; }
 }
 .brand { display:flex; align-items:center; gap:12px; text-decoration:none; }
 .brand-tagline { color:#19b8e6; font-weight:700; letter-spacing:.12em; text-transform:uppercase; font-size:.85rem; white-space:nowrap; }
+
+
+/* Arthur review: whole page background white (not the letters),
+   header white too, logo transparent over white with its black
+   background/outline removed. */
+body,
+.site-header,
+.main-nav,
+.hero,
+.page-hero,
+section.alt,
+.guarantee,
+.contact-box,
+.contact-card,
+.cta-band,
+.site-footer,
+.form-placeholder,
+.price-card.featured {
+  background: #ffffff;
+  background-image: none;
+}
+.site-header { border-bottom: 3px solid var(--cyan); }
+/* Logo file has a black background: invert it to white, restore its
+   blue/cyan hues, then multiply so the white drops out transparently
+   over the white page. No black box, border, or outline remains. */
+.brand img,
+.hero .logo-hero {
+  filter: invert(1) hue-rotate(180deg);
+  mix-blend-mode: multiply;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  box-shadow: none;
+}
+.brand-tagline { color: var(--cyan-dark); }
+.main-nav a { color: var(--ink); }
+.main-nav a:hover,
+.main-nav a.active { background: var(--sky); color: var(--deep); }
+.hero,
+.page-hero,
+.cta-band { color: var(--ink); }
+.hero h1,
+.page-hero h1,
+.cta-band h2 { color: var(--ink); }
+.hero h1 .accent,
+.cta-band h2 .accent { color: var(--blue); }
+.hero .lede,
+.page-hero p,
+.cta-band p { color: #33505f; }
+.hero .hero-area { color: #48626f; }
+.btn-outline { color: var(--blue); border-color: var(--blue); }
+.btn-outline:hover { background: var(--sky); color: var(--deep); }
+.site-footer { color: #33505f; border-top: 3px solid var(--cyan); }
+.site-footer h4 { color: var(--ink); }
+.site-footer a { color: var(--blue); }
+.site-footer a:hover { color: var(--cyan-dark); }
+.footer-bottom { border-top: 1px solid var(--line); color: #48626f; }
