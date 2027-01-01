@@ -324,3 +324,18 @@ section.alt,
   mix-blend-mode: normal;
   background: #000000;
 }
+/* Arthur correction: no rectangular black. Page/header stay white,
+   logo transparent over white, letters unchanged, and only the
+   inner tips of the symbol itself are black. The SVG filter makes
+   the logo file's pure-black background transparent (alpha from
+   color) while keeping its original colors, so the dark inner
+   tips of the symbol stay black and the teal letters are unchanged. */
+.brand img,
+.hero .logo-hero {
+  filter: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='t' color-interpolation-filters='sRGB'%3E%3CfeColorMatrix type='matrix' values='1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 5 5 5 0 -0.15'/%3E%3C/filter%3E%3C/svg%3E#t");
+  mix-blend-mode: normal;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  box-shadow: none;
+}
