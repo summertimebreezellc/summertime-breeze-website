@@ -419,3 +419,13 @@ section.alt,
   .brand img { height: 104px; }
   .hero .logo-hero { width: 98vw; }
 }
+
+/* Top header COOLING & HEATING text: no black outline. */
+.brand-tagline {
+  text-shadow: none;
+  -webkit-text-stroke: 0;
+  outline: 0;
+  border: 0;
+  box-shadow: none;
+  filter: none;
+}
