@@ -373,3 +373,18 @@ section.alt,
   outline: 0;
   box-shadow: none;
 }
+
+/* Arthur: do NOT outline Summertime Breeze LLC / Cooling & Heating.
+   Split filter: gentle clean version for the letters (no outline,
+   border, or shadow), solid-black-tip version clipped to the
+   symbol area only (top of the logo), blue left alone, transparent
+   on white, no rectangular black. */
+.brand img,
+.hero .logo-hero {
+  filter: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='t' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeColorMatrix in='SourceGraphic' type='matrix' values='1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 4 4 4 0 -0.45' result='clean'/%3E%3CfeColorMatrix in='SourceGraphic' type='matrix' values='1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 12 12 12 0 -0.5' result='a'/%3E%3CfeComponentTransfer in='a' x='0' y='0' width='100%25' height='52%25' result='tip'%3E%3CfeFuncR type='table' tableValues='0 0 0 0.01 0.06 0.28 0.52 0.74 0.88 0.97 1'/%3E%3CfeFuncG type='table' tableValues='0 0 0 0.01 0.06 0.28 0.52 0.74 0.88 0.97 1'/%3E%3CfeFuncB type='table' tableValues='0 0 0 0.01 0.06 0.28 0.52 0.74 0.88 0.97 1'/%3E%3C/feComponentTransfer%3E%3CfeMerge%3E%3CfeMergeNode in='clean'/%3E%3CfeMergeNode in='tip'/%3E%3C/feMerge%3E%3C/filter%3E%3C/svg%3E#t");
+  mix-blend-mode: normal;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  box-shadow: none;
+}
