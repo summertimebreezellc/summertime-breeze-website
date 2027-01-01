@@ -410,3 +410,12 @@ section.alt,
   .brand img { height: 84px; }
   .hero .logo-hero { width: 96vw; }
 }
+
+/* Arthur: more bigger, fill up more of it. Logo fills more of the
+   header/hero width, letters not cropped, transparent PNG as-is. */
+.brand img { height: 152px; width: auto; }
+.hero .logo-hero { width: min(1080px, 97vw); height: auto; }
+@media (max-width: 640px) {
+  .brand img { height: 104px; }
+  .hero .logo-hero { width: 98vw; }
+}
