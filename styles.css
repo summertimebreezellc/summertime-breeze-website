@@ -308,3 +308,8 @@ section.alt,
 .site-footer a { color: var(--blue); }
 .site-footer a:hover { color: var(--cyan-dark); }
 .footer-bottom { border-top: 1px solid var(--line); color: #48626f; }
+
+.price-box.featured { background: #ffffff; background-image: none; }
+.page-hero h1 .accent { color: var(--blue); }
+
+
