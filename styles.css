@@ -388,3 +388,16 @@ section.alt,
   outline: 0;
   box-shadow: none;
 }
+
+/* Transparent PNG logo (images/logo.png, like Facebook): display
+   exactly as file. No SVG filter, invert, blend, outline, border,
+   or shadow on the logo or its letters. White page/header kept. */
+.brand img,
+.hero .logo-hero {
+  filter: none;
+  mix-blend-mode: normal;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  box-shadow: none;
+}
