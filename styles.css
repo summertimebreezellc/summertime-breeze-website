@@ -314,3 +314,13 @@ section.alt,
 
 
 .hero p.lede { color: #33505f; }
+
+/* Arthur review update: black back in the logo area only.
+   Page and header backgrounds stay white; the logo image shows
+   with its original black background again. */
+.brand img,
+.hero .logo-hero {
+  filter: none;
+  mix-blend-mode: normal;
+  background: #000000;
+}
